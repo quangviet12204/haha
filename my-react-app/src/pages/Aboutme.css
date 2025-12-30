@@ -1,0 +1,77 @@
+.about-me-section.neon-theme {
+  padding: 70px 0;
+ 
+  color: #fff;
+}
+
+/* Glassmorphism Card */
+.neon-theme .about-card {
+  border-radius: 22px;
+  background: rgba(78, 59, 59, 0.85);
+  border: 2px solid rgba(0,255,255,.3);
+  box-shadow: 0 0 30px rgba(0,255,255,.4),
+              inset 0 0 10px rgba(255,255,255,.1);
+  backdrop-filter: blur(8px);
+  transition: .6s;
+}
+
+.neon-theme .about-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 50px rgba(0,255,255,.8),
+              0 0 20px rgba(162,0,255,.7);
+}
+
+/* Title Neon */
+.neon-title {
+  color: #00ffff;
+  text-shadow: 0 0 15px cyan, 0 0 40px cyan;
+  letter-spacing: 2px;
+}
+
+/* Image */
+.neon-theme .about-img {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(162,0,255,.6);
+  transition: .6s;
+}
+
+.neon-theme .about-img:hover {
+  transform: scale(1.08) rotate(.5deg);
+  box-shadow: 0 0 60px rgba(255,0,255,1);
+}
+
+/* Text smooth Apple style */
+.intro-text {
+  color: #d6d6d6;
+  line-height: 1.7;
+}
+
+/* Stats */
+.stat-card {
+  padding: 20px 0;
+  background: rgba(255,255,255,.05);
+  border-radius: 14px;
+  transition: .5s;
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+.stat-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 0 25px rgba(0,255,255,.7);
+}
+
+.glow {
+  color: cyan;
+  text-shadow: 0 0 20px cyan, 0 0 50px cyan;
+}
+
+/* Smooth Fade */
+.fade-in {
+  animation: fadeIn 1.4s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

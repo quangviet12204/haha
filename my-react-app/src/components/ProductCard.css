@@ -1,0 +1,24 @@
+.card {
+  width: 260px;            /* to hơn */
+  border-radius: 12px;
+}
+
+.product-image {
+  width: 100%;
+  height: 220px;           /* ảnh to hơn */
+  object-fit: cover;
+  border-radius: 10px;
+}
+.product-card {
+  width: 260px;        /* CARD TO HƠN */
+  border-radius: 12px;
+}
+
+.product-image {
+  width: 100%;
+  height: 220px;       /* ẢNH TO HƠN */
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  background: #fff;
+}

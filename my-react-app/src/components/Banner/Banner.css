@@ -1,0 +1,100 @@
+.banner-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.banner-container {
+  flex: 1;
+  min-width: 300px;
+  max-width: 800px;
+}
+
+/* Banner chính */
+.banner-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.side-info {
+  flex: 0 0 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-item {
+  border-radius: 8px;
+}
+
+/* Animation hover */
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .banner-wrapper {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .banner-container {
+    max-width: 100%;
+  }
+
+  .banner-image {
+    height: 250px;
+  }
+
+  .side-info {
+    flex: none;
+    order: -1;
+  }
+}
+
+.bgrbn {
+  margin-left: 5rem;
+}
+
+.bgrs {
+  margin-left: 5rem;
+}
+
+.bgs {
+  margin-top: 4rem;
+}
+
+/* ===============================
+   3 Ô NHỎ – BẰNG NHAU
+================================ */
+
+/* Chiều cao chung */
+.hover-card {
+  height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+/* Ảnh trong 3 ô */
+.hover-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Text phía dưới giữ đều */
+.hover-card .text-center {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

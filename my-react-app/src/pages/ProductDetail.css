@@ -1,0 +1,58 @@
+.product-detail-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 75vh;
+  padding: 40px 10px;
+}
+
+/* Thẻ card chính */
+.product-detail-card {
+  background: #fff;
+  width: 95%;
+  max-width: 1100px;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+  border: 1px solid #ddd;
+}
+
+/* Bọc hình để căn giữa đúng */
+.image-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Ảnh – KHÔNG CẮT, KHÔNG MẤT ĐẦU */
+.detail-image {
+  width: 100%;
+  max-width: 700px;     /* tăng bề ngang */
+  height: auto;
+  max-height: 500px;    /* tăng chiều cao */
+  object-fit: contain;
+  border-radius: 14px;
+  display: block;
+}
+
+
+/* Thông tin bên phải */
+.detail-info {
+  padding: 10px 25px;
+}
+.des {
+  margin-top: 20px;
+  background-color: #DDDDDD;
+  padding: 15px;
+  border-radius: 10px;
+  margin-left: 11rem;
+}
+.ima {
+
+  margin-left: 5rem ;
+  height: 500px; 
+  width: 333px;
+}
+.bgr {
+  background-color: #EEEEEE;
+}

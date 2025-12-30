@@ -1,0 +1,21 @@
+.nav-link-custom {
+  color: #ffffff !important;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  text-decoration: none;
+}
+
+.nav-link-custom:hover {
+  color: #5edbe4ed !important;
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(to right, #de421b, #f0ec05);
+  border-image-slice: 1;
+}
+
+.logo-img {
+  height: 20px;        /* Logo cao 20px */
+  width: auto;         /* Tự giữ tỉ lệ */
+  object-fit: contain; /* Không bị méo */
+  margin-bottom: 0;    /* Xóa khoảng cách dưới */
+  vertical-align: middle; /* Căn giữa với chữ */
+}
+

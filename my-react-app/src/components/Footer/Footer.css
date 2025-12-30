@@ -1,0 +1,66 @@
+/* ================= FOOTER LINK ================= */
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* ================= SOCIAL ICON ================= */
+.social-icon {
+  font-size: 1.4rem;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.social-icon:hover {
+  color: #ffcc00;
+}
+
+/* ================= LOGO ================= */
+.footer-logo-img {
+  width: 180px;
+  height: auto;
+}
+
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ================= STORE BUTTON ================= */
+.store-btn {
+  width: 150px;
+  height: auto;
+  transition: transform 0.2s ease;
+}
+
+.store-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ================= FOOTER LAYOUT ================= */
+
+
+/* ================= STICKY FOOTER ================= */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+
